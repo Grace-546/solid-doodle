@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+ <meta name="viewport"
+ content="width-device-width" initial-scale="1.0" />
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="style.css"> <link rel="stylesheet"  href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+</head>
+<body>
+  <!-------------header------------------>
+    <header class="header">
+      <a href="#"><img src="gracie.png" alt="logo" > </a>  
+       <div class="navMenu" id="navMenu">
+      <i class="bx bx-window-close" onclick="closeMenu()"></i> 
+ <ul>
+     <li><a href="index.html">Home</a></li>
+     <li><a href="about.html">About</a></li>
+ <li><a href="services.html">Services</a></li> <li><a href="portfolio.html">Portfolio</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+      </ul>
+       </div>
+    <i class="bx bx-menu" onclick="openMenu()"></i>
+    </header>
+    
+    <!------------sub-header-Session------------>
+ <section class="sub-header" id="sub-header"> 
+        <h1> Contact<span> Me!</span> </h1>
+    </section>
+    
+    
+  <!-- ---Contact session------->
+  <section class="map">
+ <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3940.666727253309!2d7.373186673570233!3d9.002781889401815!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x104e7354e8ee6539%3A0x871419c86e3b4a9a!2sA%20and%20G%20Estate!5e0!3m2!1sen!2sng!4v1754394478652!5m2!1sen!2sng" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"><</iframe>
+  </section>
+    <section class="contact" id="contact">
+        <div class="contact-text">
+       
+    <h4 class="dot">Whatever your project maybe...</h4>
+       <p>As a design technologist, I'm skilled in the latest design and development techniques and I have a passion for creating unique and effective user experience.
+       Let's talk about your specific needs and see how I can help.</p>   
+       <div class="list">
+          
+    <li><a href="#">08184240032</a></li>      <li><a href="#">gracemoyosore352@gmail.com</a></li>   <li><a href="#">Like, Share & Subscribe</a></li>  
+        </div>
+        
+       <div class="icons">
+      <a href="#">    <i class='bx bxl-facebook'></i></a>
+      
+        <a href="#">    <i class='bx bxl-twitter'></i></a>
+        <a href="#">    <i class='bx bxl-instagram-alt'></i></a>
+        
+          <a href="#">    <i class='bx bxl-youtube'></i></a>
+            <a href="#">    <i class='bx bxl-tiktok'></i></a>
+            
+              <a href="#">    <i class='bx bxl-whatsapp'></i></a>
+      
+      
+       </div>
+       </div>
+       
+       <div class="contact-form">
+           <form action="">
+  <input type="name" placeholder="Your Name" required>
+               <input type="email" placeholder="Your Email" required>
+               <input type="number" placeholder="Your Mobile Number" required>
+ <textarea name="" id="" cols="35" rows="10" placeholder ="How can I help you?"required></textarea>
+        <input type="submit" value="Send Message" class ="submit" onclick="window.open('mailto: gracemoyosore352@gmail.com? subject=connecting with you x codeBloom Hub&body=Hi%20Gracie!%20I%20want%20to%20connect%20with%20you...')" required>
+           </form>
+       </div>
+        </div>
+    </section>
+    
+   
+   <!----------- footer----- -->
+   <footer class="footer">
+       <div class="attribution">
+           <p>Design With <I class='bx bx-heart'></I> By Gracie</p>
+       </div>
+       <div class="move-up">
+           <a href="#sub-header"><I class='bx bx-up-arrow-alt'></I></a>
+       </div>
+   </footer>
+   
+    <!-- JS for toogle menu -->
+    <script>
+        var navMenu= document.getElementById("navMenu");
+        
+        function openMenu() {
+            navMenu.style.right="0";
+            }
+        function closeMenu() {
+            navMenu.style.right="-200px";
+        }
+    </script>
+    
+    
+</body>
+</html>

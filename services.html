@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+ <meta name="viewport"
+ content="width-device-width" initial-scale="1.0" />
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="style.css"> <link rel="stylesheet"  href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+</head>
+<body>
+  <!-------------header------------------>
+    <header class="header">
+      <a href="#"><img src="gracie.png" alt="logo" > </a>  
+       <div class="navMenu" id="navMenu">
+      <i class="bx bx-window-close" onclick="closeMenu()"></i> 
+ <ul>
+     <li><a href="index.html">Home</a></li>
+     <li><a href="about.html">About</a></li>
+ <li><a href="services.html">Services</a></li> <li><a href="portfolio.html">Portfolio</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+      </ul>
+       </div>
+    <i class="bx bx-menu" onclick="openMenu()"></i>
+    </header>
+    
+    <!------------sub-header-Session------------>
+ <section class="sub-header" id="sub-header"> 
+     <h1><span>My</span> Services</h1></div>
+    </section>
+    
+     <!-- --------Services session--------- -->
+    <section class="services" id="services">
+        <div class="text-title"> 
+   <h2>What I <span>Do?</span></h2> 
+   </div>
+        <div class="services-content">
+        <div class="box">
+        <div class="icons">
+            <I class="bx bx-code"></I>
+            </div>
+           <h3> Frontend Development</h3>  
+           <p> I take beautiful UI designs and bring them to life with clean functional code using HTML,CSS and JavaScript, i make sure that every detail is absolutely correct,so the final result is a seamless and user-friendly experience. From concept to completion, I'm here to make your vision a reality.</p>
+       <a href="#" class="btn">Start a Project</a>
+            </div>
+           
+<div class="box">
+        <div class="icons">
+            <I class="bx bx-devices"></I>
+            </div>
+           <h3> UI/UX Design</h3>  
+           <p> Design exceeds making things look pretty, it's about solving problems in a user-friendly way. That's why I approach UI/UX design with a focus on the end user, creating interfaces that are intuitive and easy to use. Let's create an experience that delights your users and meet your goals.</p>
+       <a href="#" class="btn">Start a Project</a>
+            </div>
+            
+<div class="box">
+        <div class="icons">
+            <I class="bx bx-pen"></I>
+            </div>
+           <h3> Graphics Design</h3>  
+          <p> Good graphics design is about more than just making things look beautiful, it's about communicating ideas & emotions through visual elements whether it's a logo,an illustration, or a complete brand identity. I use my graphics design skills to create designs that are eye-catching & effective.</p>
+       <a href="#" class="btn">Start a Project</a>
+            </div>
+         </div>
+        
+    </section>
+    
+    <section class="others" id="others">
+        <div class="sub-text-title">
+       <h2> <span>Other</span> Services</h2>
+        </div>
+        <div class="others-img">
+            <img src="tra.png" alt="logo">
+            
+            <span class="circle-spin"></span>
+        </div>
+        <div class="others-text">
+            <h3>Web Development <span>Training</span></h3>
+        </div>
+        <p> I'm passionate about helping people learn the skills they need to succeed in the world of web development. <br><br>My training courses focuses on the basics of HTML, CSS and JavaScript giving students a solid foundation to build on.<br><br>
+        At the end of my courses, students have the tools they need to create their own websites and start their own web development journeys.
+        </p>
+        <div>
+  <a href="#" class ="btn" onclick="window.open('mailto: gracemoyosore352@gmail.com? subject=connecting with you x codeBloom Hub&body=Hi%20Gracie!%20I%20want%20to%20enrol%20with%20you...')">Enrol Now</a>
+        </div>
+        
+    </section>
+    
+    
+   
+   <!----------- footer----- -->
+   <footer class="footer">
+       <div class="attribution">
+           <p>Design With <I class='bx bx-heart'></I> By Gracie</p>
+       </div>
+       <div class="move-up">
+           <a href="#sub-header"><I class='bx bx-up-arrow-alt'></I></a>
+       </div>
+   </footer>
+   
+    <!-- JS for toogle menu -->
+    <script>
+        var navMenu= document.getElementById("navMenu");
+        
+        function openMenu() {
+            navMenu.style.right="0";
+            }
+        function closeMenu() {
+            navMenu.style.right="-200px";
+        }
+    </script>
+    
+    
+</body>
+</html>
